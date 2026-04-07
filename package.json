@@ -1,0 +1,11 @@
+{
+  "name": "stocky",
+  "private": true,
+  "workspaces": ["apps/*", "packages/*"],
+  "scripts": {
+    "dev": "bun run --filter '@stocky/*' dev",
+    "build": "bun run --filter '@stocky/*' build",
+    "test": "bun test",
+    "typecheck": "bunx tsc --noEmit"
+  }
+}

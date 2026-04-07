@@ -1,0 +1,3 @@
+# Tailwind plugin for Bun.serve() dev server (bun --hot src/server.ts)
+[serve.static]
+plugins = ["bun-plugin-tailwind"]
